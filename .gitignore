@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+tests/
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
+
+# Kiro
+.kiro/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Database setup script
+setup_db.py

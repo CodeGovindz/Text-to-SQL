@@ -1,0 +1,25 @@
+# Core dependencies for Text-to-SQL Agentic System
+
+# Agent orchestration
+semantic-kernel>=1.0.0
+
+# Azure OpenAI integration
+openai>=1.0.0
+
+# Vector search
+faiss-cpu>=1.7.4
+
+# Database connectivity
+sqlalchemy>=2.0.0
+pyodbc>=5.0.0
+
+# User interface
+streamlit>=1.30.0
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Testing frameworks
+hypothesis>=6.90.0
+pytest>=7.4.0
+pytest-cov>=4.1.0
